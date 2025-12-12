@@ -1,3 +1,3 @@
-Home  
-Install  
-Troubleshooting  
+[Home](url)  
+[Install](url)
+[Troubleshooting](url)  
