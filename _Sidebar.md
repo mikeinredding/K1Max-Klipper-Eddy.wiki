@@ -1,3 +1,3 @@
 [Home](url)  
-[Install](url)
+[Install](url)  
 [Troubleshooting](url)  
