@@ -1,3 +1,3 @@
-Home
-Install
-Troubleshooting
+Home  
+Install  
+Troubleshooting  
