@@ -1,3 +1,3 @@
 Welcome to the K1Max-Klipper-Eddy wiki!
 install requires rooted machine with Creality Helper Script
-reference environment is K1MAX running 2.3.5.34 firmware with options 1,3,4,5,10 and 11 from the helper script installed. Other options may cause klipper errors such as option 8 for example.
+reference environment is K1MAX running 2.3.5.34 firmware with options 1,3,4,5,10 and 11 from the helper script installed. Other options may cause klipper errors such as option 8 for example. I have since added KAMP back to my K1max its not in the script yet I'll update it you have to disable the adaptive bed meshing in the KAMP config file but this gives you the adaptive purge which helps a bunch.
